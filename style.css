@@ -1,0 +1,81 @@
+body {
+  background: linear-gradient(120deg, #e6eef6 0%, #f8fbff 100%);
+  font-family: 'Cairo', Arial, sans-serif;
+  margin: 0;
+}
+.card {
+  max-width: 400px;
+  margin: 55px auto 0 auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 28px #b5d4fd4a;
+  padding: 32px 15px 22px 15px;
+  text-align: center;
+}
+.title {
+  font-size: 25px;
+  font-weight: bold;
+  color: #334b6b;
+  margin-bottom: 12px;
+}
+.subtitle {
+  color: #649cf7;
+  font-size: 16px;
+  margin-bottom: 22px;
+}
+.results-table {
+  width: 96%;
+  margin: 0 auto 20px auto;
+  border-collapse: separate;
+  border-spacing: 0 4px;
+}
+.results-table th, .results-table td {
+  padding: 15px 10px;
+  background: #f0f8ff;
+  font-size: 19px;
+  border-radius: 8px;
+  color: #253550;
+  text-align: center;
+  border: none;
+}
+.results-table th {
+  background: #e6eef6;
+  color: #3265c6;
+  font-weight: bold;
+  font-size: 15px;
+}
+.mean-cell {
+  font-size: 20px;
+  background: #e7f1fd;
+  color: #0d5fc7;
+  font-weight: bold;
+}
+.result-box {
+  font-size: 21px;
+  padding: 15px 0;
+  border-radius: 9px;
+  margin-bottom: 6px;
+  font-weight: bold;
+  margin-top: 18px;
+  transition: background 0.4s;
+}
+.mjtd { background: #007bff; color: #fff; }
+.gdjd { background: #28a745; color: #fff; }
+.mkbol { background: #ffc107; color: #222; }
+.d3yf { background: #fd7e14; color: #fff; }
+.rasb { background: #dc3545 !important; color: #fff !important; }
+.error {
+  color: #fff;
+  background: #dc3545;
+  font-size: 17px;
+  margin: 34px auto;
+  padding: 16px 12px;
+  border-radius: 12px;
+  max-width: 350px;
+  text-align: center;
+  font-weight:bold;
+}
+@media (max-width: 530px) {
+  .card { max-width: 99vw; padding: 10px;}
+  .results-table th, .results-table td {font-size:15px;}
+}

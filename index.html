@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>نظام تقييم أداء الموظفين</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script>
+    // جلب درجات المستخدم
+    let Numperone   = Number(prompt("ادخل درجة الانتاجية (0-100):"));
+    let Numpertow   = Number(prompt("ادخل درجة السلوك (0-100):"));
+    let Numperthree = Number(prompt("ادخل درجة روح التعاون (0-100):"));
+
+    // التأكد أن كل القيم صحيحة
+    if (
+      Numperone < 0 || Numperone > 100 ||
+      Numpertow < 0 || Numpertow > 100 ||
+      Numperthree < 0 || Numperthree > 100
+    ) {
+      document.write("<div class='error'>الرجاء إدخال القيم بين 0 و 100 فقط</div>");
+    } else {
+      let total    = Numperone + Numpertow + Numperthree;
+      let division = total / 3;
+      let resultText = "";
+      let resultClass = "";
+
+      if (division >= 90) {
+        resultText  = "ممتاز جدًا 💎";
+        resultClass = "mjtd";
+      } else if (division >= 75) {
+        resultText  = "جيد جدًا 👍";
+        resultClass = "gdjd";
+      } else if (division >= 60) {
+        resultText  = "مقبول 🙂";
+        resultClass = "mkbol";
+      } else if (division >= 50) {
+        resultText  = "ضعيف ⚠️";
+        resultClass = "d3yf";
+      } else {
+        resultText  = "راسب ❌";
+        resultClass = "rasb";
+      }
+
+      // بناء الكارت وعرض النتائج في جدول حسب الصورة
+      document.write("<div class='card'>");
+      document.write("<div class='title'>نظام تقييم أداء الموظفين</div>");
+      document.write("<div class='subtitle'>يرجى مراجعة تفاصيل الأداء التالية:</div>");
+      document.write("<table class='results-table'>");
+      document.write("<tr><th>الإنتاجية</th><th>السلوك العام</th><th>روح التعاون</th></tr>");
+      document.write("<tr>");
+      document.write("<td>" + Numperone + "</td>");
+      document.write("<td>" + Numpertow + "</td>");
+      document.write("<td>" + Numperthree + "</td>");
+      document.write("</tr>");
+      document.write("<tr><th colspan='3'>المتوسط</th></tr>");
+      document.write("<tr><td colspan='3' class='mean-cell'>" + division.toFixed(2) + "</td></tr>");
+      document.write("</table>");
+      document.write("<div class='result-box " + resultClass + "'>" + resultText + "</div>");
+      document.write("</div>");
+    }
+  </script>
+</body>
+</html>
